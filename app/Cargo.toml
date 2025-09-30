@@ -1,0 +1,9 @@
+[package]
+name = "app"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+http_server =  { path = "../http_server" }
+tokio = { version = "1.47", features = ["net", "rt-multi-thread"]}
+clap = { version = "4.5", features = ["derive"]}

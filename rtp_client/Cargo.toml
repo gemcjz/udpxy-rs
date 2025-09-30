@@ -1,0 +1,10 @@
+[package]
+name = "rtp_client"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+cache = { path = "../cache" }
+ractor = "0.15"
+socket2 = "0.6"
+tokio = { version = "1.47", features = ["net", "rt-multi-thread", "io-util"]}
